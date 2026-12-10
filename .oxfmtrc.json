@@ -1,7 +1,7 @@
 {
   "bracketSpacing": false,
   "embeddedLanguageFormatting": "auto",
-  "ignorePatterns": ["CHANGELOG.md"],
+  "ignorePatterns": ["CHANGELOG.md", ".release-please-manifest.json"],
   "jsxSingleQuote": true,
   "objectWrap": "collapse",
   "printWidth": 80,
