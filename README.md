@@ -13,6 +13,24 @@ Both skills follow `PROSE.md` at the root of the repository they work in. A repo
 
 `prose-review` runs the [`humanizer`](https://github.com/blader/humanizer) skill and offers to install it when it is missing.
 
+## Chat voice
+
+[`voice.md`](skills/prose-review/voice.md) condenses `style.md` and the `humanizer` patterns into ten rules for chat replies. The file is short enough to load into every session, so replies follow the rules without a `prose-review` run. The [global install](#global) puts it at `~/.agents/skills/prose-review/voice.md`.
+
+For Claude Code, add this import line to `~/.claude/CLAUDE.md`:
+
+```text
+@~/.agents/skills/prose-review/voice.md
+```
+
+Codex has no import syntax and reads its global instructions from `~/.codex/AGENTS.md`. It follows a symlink at that path, so linking the file to `voice.md` keeps the rules current after `npx skills update -g`:
+
+```sh
+ln -s ~/.agents/skills/prose-review/voice.md ~/.codex/AGENTS.md
+```
+
+When `~/.codex/AGENTS.md` already holds other instructions, paste the rules into it instead, and paste them again after each `npx skills update -g`.
+
 ## Install
 
 ### Global

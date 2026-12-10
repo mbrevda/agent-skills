@@ -74,6 +74,12 @@ test('skills sync links every skill into .agents/skills and .claude/skills', () 
     }
   }
 
+  // The README points the Claude Code and Codex setup at this path.
+  assert.ok(
+    existsSync(path.join(project, '.agents/skills/prose-review/voice.md')),
+    '.agents/skills/prose-review/voice.md exists',
+  )
+
   const lock = readFileSync(path.join(project, 'skills-lock.json'), 'utf8')
   sync('--frozen-lockfile')
   assert.equal(
