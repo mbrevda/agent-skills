@@ -1,6 +1,6 @@
 {
   "name": "@mbrevda/agent-skills",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Agent skills for prose review and pull request descriptions",
   "license": "MIT",
