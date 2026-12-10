@@ -1,0 +1,5 @@
+node_modules/
+# `vale sync` downloads the packages, and only the vocabulary is committed.
+.vale/styles/*
+!.vale/styles/config/
+.vale/styles/config/grammars/
