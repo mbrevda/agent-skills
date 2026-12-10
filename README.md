@@ -4,7 +4,7 @@ Two [agent skills](https://agentskills.io) for the prose that ships with code.
 
 | Skill          | Use                                                                                             |
 | -------------- | ----------------------------------------------------------------------------------------------- |
-| `prose-review` | Draft review by a subagent that never saw how it was written, followed by a `humanizer` pass |
+| `prose-review` | Draft review by a subagent that never saw how it was written, followed by a `humanizer` pass    |
 | `pr`           | Pull request titles and descriptions, checked with `prose-review` before the pull request opens |
 
 ## Style guide
@@ -33,9 +33,7 @@ npx skills add mbrevda/agent-skills -g
     "@mbrevda/agent-skills": "github:mbrevda/agent-skills#v1.0.0",
     "skills": "1.10.1"
   },
-  "scripts": {
-    "prepare": "skills sync -y"
-  }
+  "scripts": {"prepare": "skills sync -y"}
 }
 ```
 
@@ -43,7 +41,8 @@ npx skills add mbrevda/agent-skills -g
 
 ## Development
 
-- `npm test` checks the frontmatter and the links, and runs `skills sync` in a temporary project.
+- `npm run check` runs `oxlint` and `oxfmt`.
+- `npm test` runs `skills sync` in a temporary project.
 - `npm run lint:prose` runs [Vale](https://vale.sh) on the Markdown files and the test comments.
 
 Releases come from [release-please](https://github.com/googleapis/release-please), which reads the Conventional Commits on `main`.

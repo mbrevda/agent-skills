@@ -4,12 +4,12 @@ The prose in this project is based on the [Google developer documentation style 
 
 ## Voice
 
-| Text                                                      | Voice                                                     |
-| --------------------------------------------------------- | --------------------------------------------------------- |
+| Text                                                      | Voice                                                      |
+| --------------------------------------------------------- | ---------------------------------------------------------- |
 | Docs, README, code comments, decision records, blog posts | Objective, third person, passive when the actor is omitted |
-| Commit messages and pull request titles                   | Imperative, in the repository's commit message convention |
-| Pull request bodies                                       | Same as docs                                              |
-| GitHub replies                                            | Conversational, first person                              |
+| Commit messages and pull request titles                   | Imperative, in the repository's commit message convention  |
+| Pull request bodies                                       | Same as docs                                               |
+| GitHub replies                                            | Conversational, first person                               |
 
 ## Customizations
 

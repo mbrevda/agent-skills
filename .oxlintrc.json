@@ -1,0 +1,52 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "categories": {
+    "correctness": "error",
+    "perf": "error",
+    "restriction": "error",
+    "style": "error"
+  },
+  "env": {"builtin": true, "node": true},
+  "options": {"reportUnusedDisableDirectives": "error"},
+  "plugins": ["eslint", "oxc", "import", "jsdoc", "promise", "unicorn"],
+  "rules": {
+    "arrow-body-style": ["error", "as-needed"],
+    "eslint/capitalized-comments": "off",
+    "eslint/curly": "off",
+    "eslint/func-style": [
+      "error",
+      "declaration",
+      {"allowArrowFunctions": true}
+    ],
+    "eslint/id-length": "off",
+    "eslint/init-declarations": "off",
+    "eslint/max-params": "off",
+    "eslint/max-statements": "off",
+    "eslint/no-console": "off",
+    "eslint/no-continue": "off",
+    "eslint/no-magic-numbers": "off",
+    "eslint/no-nested-ternary": "off",
+    "eslint/no-ternary": "off",
+    "eslint/no-undefined": "off",
+    "eslint/one-var": "off",
+    "eslint/prefer-named-capture-group": "off",
+    "eslint/sort-imports": ["error", {"ignoreDeclarationSort": true}],
+    "import/consistent-type-specifier-style": "off",
+    "import/extensions": ["error", {"ignorePackages": true}],
+    "import/no-cycle": "error",
+    "import/no-default-export": "off",
+    "import/no-named-export": "off",
+    "import/no-nodejs-modules": "off",
+    "import/prefer-default-export": "off",
+    "oxc/no-async-await": "off",
+    "oxc/no-map-spread": "off",
+    "oxc/no-optional-chaining": "off",
+    "oxc/no-rest-spread-properties": "off",
+    "promise/prefer-await-to-callbacks": "off",
+    "promise/prefer-await-to-then": "off",
+    "unicorn/catch-error-name": ["error", {"name": "err"}],
+    "unicorn/filename-case": ["error", {"case": "camelCase"}],
+    "unicorn/no-null": "off",
+    "unicorn/switch-case-braces": ["error", "avoid"]
+  }
+}
