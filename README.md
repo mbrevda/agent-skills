@@ -31,7 +31,7 @@ npx skills add mbrevda/agent-skills -g
 {
   "devDependencies": {
     "@mbrevda/agent-skills": "github:mbrevda/agent-skills#v1.0.0",
-    "skills": "1.10.1"
+    "skills": "1.0.0"
   },
   "scripts": {"prepare": "skills sync -y"}
 }
